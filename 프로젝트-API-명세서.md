@@ -1,0 +1,5 @@
+![메인 프로젝트 - API 명세서 (1)_page-0001](https://user-images.githubusercontent.com/52318666/194469709-67d9a799-b8b3-4824-b4bf-0c2889ba0ac1.jpg)
+![메인 프로젝트 - API 명세서 (1)_page-0002](https://user-images.githubusercontent.com/52318666/194469713-92569899-5ab9-4948-b68e-e4a6821b8917.jpg)
+![메인 프로젝트 - API 명세서 (1)_page-0003](https://user-images.githubusercontent.com/52318666/194469715-3d33c789-9a34-402d-9a75-3e26d5486006.jpg)
+![메인 프로젝트 - API 명세서 (1)_page-0004](https://user-images.githubusercontent.com/52318666/194469717-1aeb6a2c-56f2-4a79-a32f-8ff24c35b2de.jpg)
+![메인 프로젝트 - API 명세서 (1)_page-0005](https://user-images.githubusercontent.com/52318666/194469721-ae3ee177-b3c1-4de3-ab15-18467f2d32dd.jpg)
