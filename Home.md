@@ -4,3 +4,5 @@ Welcome to the seb39_main_053 wiki!
 - 요구사항 정의서 : [Link](https://github.com/codestates-seb/seb39_main_053/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 - 테이블 명세서 : [Link](https://github.com/codestates-seb/seb39_main_053/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
 - API 명세서 : [Link](https://github.com/codestates-seb/seb39_main_053/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- USER FLOW : [Link]
+- 화면 정의서 : [Link]
