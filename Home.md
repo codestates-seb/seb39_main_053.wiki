@@ -6,4 +6,4 @@ Welcome to the seb39_main_053 wiki!
 - API 명세서 : [Link](https://github.com/codestates-seb/seb39_main_053/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - User Flow : [Link]
 - 화면 정의서 : [Link]
-- Figma : [Link]
+- Figma : [Link](https://www.figma.com/proto/wNV7tvhnAfc0G3ESfQgicF/Untitled?page-id=0%3A1&node-id=52%3A195&viewport=-919%2C60%2C0.27&scaling=scale-down&starting-point-node-id=52%3A195)
